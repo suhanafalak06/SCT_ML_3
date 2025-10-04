@@ -1,0 +1,35 @@
+
+SVM Cat/Dog Classification Results
+================================
+
+Model Performance:
+- Test Accuracy: 0.9675
+- ROC AUC: 0.9954
+- Best CV Score: 0.9493
+
+Best Parameters:
+{'C': 1, 'gamma': 0.01, 'kernel': 'rbf'}
+
+Training Time:
+- Basic SVM: 0.31 seconds
+- Hyperparameter Tuning: 12.21 seconds
+
+Data Split:
+- Train: 1400 samples
+- Validation: 200 samples  
+- Test: 400 samples
+
+Classification Report:
+              precision    recall  f1-score   support
+
+         Cat       0.99      0.94      0.97       200
+         Dog       0.95      0.99      0.97       200
+
+    accuracy                           0.97       400
+   macro avg       0.97      0.97      0.97       400
+weighted avg       0.97      0.97      0.97       400
+
+
+Confusion Matrix:
+[[189  11]
+ [  2 198]]
